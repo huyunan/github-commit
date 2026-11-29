@@ -89,6 +89,11 @@ groups:
         link: http://www.daziba.cn/wbdic/
         avatar: http://www.daziba.cn/favicon.ico
         desc: 五笔字根查询。
+      -
+        name: 免费音频合并
+        link: https://mp3cutterpro.com/zh-cn/audio-joiner
+        avatar: https://mp3cutterpro.com/favicon.ico
+        desc: 音频合并很好用，免费。
 ---
 
 <!-- 自定义内容 markdown 内容 会插入到 友情链接页中 -->
